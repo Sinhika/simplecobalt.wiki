@@ -6,7 +6,7 @@ Recycling recipes based on "Simple Fusion Recycle" are incorporated in "Simple C
 Cobalt sword, Blue Drift Steel sword  
 Blue Celadon sword, Green Celadon sword  
 
-Material: **Cobalt **................. Recycles into: Cobalt Ore  
+Material: **Cobalt** ................. Recycles into: Cobalt Ore  
 Catalyst: Coal / Charcoal ........ Second item: gravel block  
 Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe, axe, shovel, hoe  
 
@@ -22,4 +22,4 @@ Material: **Green Celadon** .......... Recycles into: Large Green Celadon Chunk
 Catalyst: lava bucket ............ Second item: gravel block  
 Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe, axe, shovel, hoe  
 
-Items in _Italics _produce two items, but require two input items (with the exception of Lava Buckets, which do not stack). 
+Items in _Italics_ produce two items, but require two input items (with the exception of Lava Buckets, which do not stack). 
