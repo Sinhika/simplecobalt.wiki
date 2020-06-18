@@ -12,3 +12,42 @@ Blue Celadon is a very durable alloy of Cobalt and Mythril, approcaching Thyrium
 
 Green Celadon is a powerful alloy of Cobalt and Adamantium, being more powerful than Thyrium, but more difficult to produce. It is fused using lapis powder, glowstone dust, or an Emerald (S/M/L).  
 
+**Blue Drift Steel**: Cobalt + Iron : (SC) Coal / Charcoal (MC) Gunpowder (LC) Lapis Chunk  
+
+**Blue Celadon**: Cobalt + Mythril : (SC) Redstone Dust (MC) Lapis Chunk (LC) Glowstone Dust  
+
+**Green Celadon**: Cobalt + Adamantium : (SC) Lapis Chunk (MC) Glowstone Dust (LC) Emerald  
+
+Chunks follow standard compounding recipes. Large chunks are smelted into ingots.  
+
+These materials can be used to make armor and the base tool set, all using standard recipes. The tool recipes use the Ore Directory stick entry, so mods with new wood should be compatible.  
+
+Mobs can appear in the world with all this equipment, including complete sets of armor. (Not implemented).  
+
+Cobalt and Blue Drift Steel can be used to make rails, using the same recipe as iron. Cobalt will make a batch of 24 rails, while Blue Drift Steel will make a batch of 44 rails.  
+
+## Recycle your Cobalt
+
+Recycling recipes based on "Simple Fusion Recycle" are incorporated in "Simple Cobalt" for the materials in the mod. To enable these recipes, change the boolean for the entry "enable recycling recipes" from false to true. See the "Recycling" section.  
+
+![Cobalt recycling recipes](https://raw.githubusercontent.com/Sinhika/simplecobalt/1.15/images/CobaltRecycle.png)  
+Cobalt sword, Blue Drift Steel sword  
+Blue Celadon sword, Green Celadon sword  
+
+Material: **Cobalt **................. Recycles into: Cobalt Ore  
+Catalyst: Coal / Charcoal ........ Second item: gravel block  
+Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe, axe, shovel, hoe  
+
+Material: **Blue Drift Steel** ....... Recycles into: Large Blue Drift Steel Chunk  
+Catalyst: Coal / Charcoal ........ Second item: gravel block  
+Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe, axe, shovel, hoe  
+
+Material: **Blue Celadon** ........... Recycles into: Large Blue Celadon Chunk  
+Catalyst: lava bucket ............ Second item: gravel block  
+Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe, axe, shovel, hoe  
+
+Material: **Green Celadon** .......... Recycles into: Large Green Celadon Chunk  
+Catalyst: lava bucket ............ Second item: gravel block  
+Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe, axe, shovel, hoe  
+
+Items in _Italics _produce two items, but require two input items (with the exception of Lava Buckets, which do not stack). 
