@@ -6,6 +6,7 @@ Cobalt is a hard, dense metal that is somewhat comparable to Mythril. It does no
 
 Cobalt Ore requires a pickaxe with a "level 2" rating (iron, bronze) or higher to mine.  
 
+![New Cobalt blocks and textures](https://github.com/Sinhika/simplecobalt/blob/1.18/images/cobalt_new_blocks.png?raw=true)
 Blue Drift Steel is an alloy of Cobalt and Iron. It is fused using coal / charcoal, gunpowder, or lapis powder (S/M/L). It is durable and hold a sharp edge. Further, Blue Drift Steel is very special in that when a full suit of armor is worn, it negates all damage from falling.  
 
 Blue Celadon is a very durable alloy of Cobalt and Mythril, approcaching Thyrium in strength. It is fused using redstone dust, lapis powder, or glowstone dust (S/M/L).  
