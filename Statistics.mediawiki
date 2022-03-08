@@ -39,5 +39,11 @@ Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the
 |-
 ! Material !! Durability !! Enchantability !! Toughness !! Feet !! Legs !! Chest !! Head
 |-
-| Tin || 9 || 8 || 0.0 || 1 || 2 || 3 || 2
+| Cobalt || 24 || 8 || 0.0 || 3 || 3 || 4 || 3
+|-
+| Blue Drift Steel || 26 || 16 || 2.0 || 3 || 5 || 6 || 3
+|-
+| Blue Celadon || 30 || 24 || 1.0 || 4 || 5 || 6 || 4
+|-
+| Green Celadon || 44 || 26 || 1.0 || 5 || 8 || 9 || 5
 |}
