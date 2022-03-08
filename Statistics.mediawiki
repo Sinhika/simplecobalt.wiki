@@ -27,6 +27,10 @@ Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the
 | Cobalt || Iron || 960 || 7.0 || 2.0 || 8 || cobalt ingot
 |-
 | Blue Drift Steel || Iron || 1240 || 13.0 || 2.0 || 16 || blue drift steel ingot
+|-
+| Blue Celadon || Diamond || 1740 || 20.0 || 5.0 || 24 || blue celadon ingot
+|-
+| Green Celadon || Netherite || 2120 || 24.0 || 6.0 || 26 || green celadon ingot
 |}
 
 ==Armor==
