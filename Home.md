@@ -1,6 +1,7 @@
 # Simple Cobalt
 ![All cobalt items and blocks](https://raw.githubusercontent.com/Sinhika/simplecobalt/1.15/images/CobaltItem.png)  
 The materials above are Cobalt (top), Blue Drift Steel, Blue Celadon, and Green Celadon. The armors below are Cobalt / Blue Drift Steel / Blue Celadon / Green Celadon. To the right is Cobalt Ore.  
+
 ![Cobalt Armors](https://raw.githubusercontent.com/Sinhika/simplecobalt/1.15/images/CobaltArmor.png)![Cobalt Ore](https://raw.githubusercontent.com/Sinhika/simplecobalt/1.15/images/oreCobaltimage.jpg)  
 Cobalt is a hard, dense metal that is somewhat comparable to Mythril. It does not hold as sharp an edge, and has a lower enchantability, but has a higher durability. Mythril tools cut faster, but Cobalt last longer. Mythril armor provides slightly better defense, but Cobalt armor is more durable.  
 
@@ -26,3 +27,9 @@ These materials can be used to make armor and the base tool set, all using stand
 Mobs can appear in the world with all this equipment, including complete sets of armor. (Not implemented).  
 
 Cobalt and Blue Drift Steel can be used to make rails, using the same recipe as iron. Cobalt will make a batch of 24 rails, while Blue Drift Steel will make a batch of 44 rails.  
+
+## How Simple Cobalt Came to Be
+
+An anecdote from BigBantha0:  
+
+>So, back in the good old days of 1.6.4, there was a mod called some variation of  'Jewelcraft' (can't quite remember the name; small-ish mod that added in ~12 gemstones, their ores, and tools) and there was some bizarre conflict between SimpleOres and it where Jewelcraft would somehow override and overwrite SO's ore spawn. After lengthy troubleshooting with Alex and Akka (who had only just started making his addons) we used Akka's brand-new Cobalt mod as a testing ground, to see if it was just SO that was affected (of note: I had many other mods installed that added in ores and such, and the issue only happened between SO and Jewelcraft, IE: no Jewelcraft, and SO generated; Jewelcraft, and SO ore disappeared). To test this, he implemented a cobalt ore (as the mod had no ore to start with; I think you found it in chests, akin to chainmail) using SO's spawning code, and what do you know, it too was affected! So, after a while, we ran out of ideas, and just declared Jewelcraft cursed (its author never responded to any messages btw) and moved on.
